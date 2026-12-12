@@ -37,3 +37,10 @@ Blender에서 여는 법:
 | `robot_colmap_high_refine_texture.obj` (+ `.mtl`, `_texture.jpg`) | 로봇 피규어 | 위 high 결과 + OpenMVS 메시 정밀화 + 사진 텍스처 (수동 실행) | 면 150k. `_views.jpg` 참고 |
 | `robot_colmap_medium_refine_texture_p11_bad.glb` | 로봇 피규어 | COLMAP medium + Poisson 11 + 정밀화 + 텍스처 (서버) | **실패 사례:** medium에 Poisson 11을 쓰면 안쪽 겹 표면 때문에 텍스처가 주황(어떤 사진에도 안 보인 면)으로 망가짐. 정렬도 1차 버전이라 기울어짐 |
 | `robot_colmap_medium_texture_upright.glb` (+ `.ply`) | 로봇 피규어 | COLMAP medium + 사진 텍스처 + 바닥 기준 정렬 (서버, 최종 방식) | **추천.** 12분. 바닥 평면 기준으로 세움 |
+
+## 2026-12-13 (발표 자료)
+
+| 파일 | 내용 | 비고 |
+|---|---|---|
+| `V23D_기획서_v5.pptx` | 발표 PPT 5장 (제목, 목적, 개발 내용, 활용, 시장성) | 비전 AI 파운데이션 모델 활용 프로젝트 기획서. 2026-12-14 발표 |
+| `V23D_발표대본.md` | 위 PPT의 발표 대본 (약 5분) | 「 」는 화면에서 가리킬 곳 |
